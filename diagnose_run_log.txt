@@ -1,0 +1,49 @@
+W1118 20:18:52.335000 93778 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+/bin/sh: mvn: command not found
+/opt/anaconda3/envs/db-gpt/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+2025-11-18 20:18:56,074 - modeling_baichuan.py[line:30] - WARNING: Xformers is not installed correctly. If you want to use memory_efficient_attention to accelerate training use the following command to install Xformers
+pip install xformers.
+/opt/anaconda3/envs/db-gpt/lib/python3.10/site-packages/bitsandbytes/cextension.py:34: UserWarning: The installed version of bitsandbytes was compiled without GPU support. 8-bit optimizers, 8-bit multiplication, and GPU quantization are unavailable.
+  warn("The installed version of bitsandbytes was compiled without GPU support. "
+You are using an old version of the checkpointing format that is deprecated (We will also silently ignore `gradient_checkpointing_kwargs` in case you passed it).Please update to the new format on your modeling file. To use the new format, you need to completely remove the definition of the method `_set_gradient_checkpointing` in your model.
+<flow>{"title": "初始化专家角色", "content": "", "isCompleted": 0, "isRuning": 1}</flow>
+==templates==: 3
+<flow>{"title": "初始化专家角色", "content": "初始化的专家为：IoExpert、MemoryExpert、ConfigurationExpert、WorkloadExpert、RecoveryExpert、CpuExpert、IndexExpert、DiskExpert、QueryExpert", "isCompleted": 1, "isRuning": 0}</flow>
+<flow>{"title": "初始化诊断报告", "content": "", "isCompleted": 0, "isRuning": 1}</flow>
+<flow>{"title": "初始化诊断报告", "content": "诊断报告已经初始化", "isCompleted": 1, "isRuning": 0}</flow>
+'NoneType' object has no attribute 'cadam32bit_grad_fp32'
+Traceback (most recent call last):
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/run_diagnose.py", line 92, in <module>
+    asyncio.run(main(args))
+  File "/opt/anaconda3/envs/db-gpt/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/opt/anaconda3/envs/db-gpt/lib/python3.10/asyncio/base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/run_diagnose.py", line 34, in main
+    report, records = await multi_agents.run(args)
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/multiagents/multiagents.py", line 98, in run
+    report, records = await self.environment.step(args)
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/multiagents/environments/dba.py", line 186, in step
+    self.reporter.initialize_report()
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/multiagents/agents/reporter.py", line 52, in initialize_report
+    anomaly_desc = self.llm.parse(role=self.name, task='desc')
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/multiagents/llms/local_chat_model.py", line 50, in parse
+    output = self.inference.inference(new_messages)
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/multiagents/localized_llms/inference.py", line 99, in inference
+    self.tokenizer, self.model = self.setup_model()
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/multiagents/localized_llms/inference.py", line 17, in setup_model
+    model = self.get_model()
+  File "/Users/huynguyen/Documents/UIT/3rd/final/DB-GPT/multiagents/localized_llms/inference.py", line 93, in get_model
+    model = AutoModelForCausalLM.from_pretrained(self.args.load, device_map="auto",trust_remote_code=True)
+  File "/opt/anaconda3/envs/db-gpt/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 561, in from_pretrained
+    return model_class.from_pretrained(
+  File "/Users/huynguyen/.cache/huggingface/modules/transformers_modules/curtis-sun/diag-baichuan2-4bit/c5b3968821180200f49bc5afb1c491532e859cc9/modeling_baichuan.py", line 621, in from_pretrained
+    state_dict = torch.load(model_file, map_location="cpu") 
+  File "/opt/anaconda3/envs/db-gpt/lib/python3.10/site-packages/torch/serialization.py", line 1484, in load
+    with _open_file_like(f, "rb") as opened_file:
+  File "/opt/anaconda3/envs/db-gpt/lib/python3.10/site-packages/torch/serialization.py", line 759, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/opt/anaconda3/envs/db-gpt/lib/python3.10/site-packages/torch/serialization.py", line 740, in __init__
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: 'curtis-sun/diag-baichuan2-4bit/pytorch_model.bin'

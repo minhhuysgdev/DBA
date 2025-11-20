@@ -1,0 +1,6 @@
+2025-11-18 20:17:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53856 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-11-18 20:18:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53894 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-11-18 20:20:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54180 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [31m400 Bad Request[0m
+2025-11-18 20:28:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55540 - "[1mGET /v1 HTTP/1.1[0m" [31m404 Not Found[0m
+2025-11-18 20:28:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55540 - "[1mGET /favicon.ico HTTP/1.1[0m" [31m404 Not Found[0m
+2025-11-18 20:28:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55570 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [31m400 Bad Request[0m

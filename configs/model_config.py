@@ -47,7 +47,7 @@ ONLINE_LLM_MODEL = {
     "openai-api": {
         "model_name": "gpt-4-0613",
         "api_base_url": "https://api.openai.com/v1",
-        "api_key": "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",
+        "api_key": "",
         "openai_proxy": "",
     },
     # advise vLLM>=0.3.0, start the server with a chat model
